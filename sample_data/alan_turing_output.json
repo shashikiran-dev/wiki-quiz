@@ -1,0 +1,72 @@
+{
+  "id": 1,
+  "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+  "title": "Alan Turing",
+  "summary": "Alan Mathison Turing OBE FRS was an English mathematician, computer scientist, logician, cryptanalyst, philosopher, and theoretical biologist.",
+  "key_entities": {
+    "people": ["Alan Turing", "Alonzo Church", "Max Newman", "Christopher Morcom"],
+    "organizations": ["University of Cambridge", "Bletchley Park", "Government Code and Cypher School", "Manchester University"],
+    "locations": ["United Kingdom", "Princeton", "Manchester", "Maida Vale, London"]
+  },
+  "sections": ["Early life", "Education", "Career and research", "World War II", "Turing test", "Stored-program computer", "Morphogenesis", "Personal life", "Prosecution", "Apology and pardon", "Legacy"],
+  "related_topics": ["Enigma machine", "Cryptography", "Computer science history", "Turing machine", "Artificial intelligence", "Manchester Mark 1"],
+  "quiz": [
+    {
+      "id": 1,
+      "question": "Where did Alan Turing complete his undergraduate studies?",
+      "options": ["Oxford University", "Cambridge University", "Harvard University", "Princeton University"],
+      "answer": "Cambridge University",
+      "explanation": "Turing studied mathematics at King's College, University of Cambridge, graduating in 1934.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "question": "What was Alan Turing's main contribution during World War II?",
+      "options": ["Atomic bomb research", "Breaking the Enigma code", "Inventing radar systems", "Developing jet engines"],
+      "answer": "Breaking the Enigma code",
+      "explanation": "Turing led the team at Bletchley Park that cracked the Enigma cipher used by Nazi Germany, significantly shortening the war.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 3,
+      "question": "What concept did Alan Turing introduce to evaluate machine intelligence?",
+      "options": ["The Halting Problem", "The Church-Turing Thesis", "The Turing Test", "The Von Neumann Architecture"],
+      "answer": "The Turing Test",
+      "explanation": "In his 1950 paper 'Computing Machinery and Intelligence', Turing proposed the Imitation Game, now known as the Turing Test.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 4,
+      "question": "In which year was Alan Turing born?",
+      "options": ["1908", "1912", "1920", "1935"],
+      "answer": "1912",
+      "explanation": "Alan Turing was born on 23 June 1912 in Maida Vale, London.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 5,
+      "question": "What was the theoretical computing model that Turing introduced in 1936?",
+      "options": ["Boolean Machine", "Turing Machine", "Babbage Engine", "Von Neumann Machine"],
+      "answer": "Turing Machine",
+      "explanation": "In 1936, Turing published 'On Computable Numbers', which introduced the Turing machine — a theoretical model of computation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 6,
+      "question": "Turing's biological research focused on which mathematical process in nature?",
+      "options": ["Natural selection", "Cellular division", "Morphogenesis", "Photosynthesis"],
+      "answer": "Morphogenesis",
+      "explanation": "Turing published 'The Chemical Basis of Morphogenesis' in 1952, explaining pattern formation in nature using reaction-diffusion equations.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 7,
+      "question": "What legal charge was Alan Turing convicted of in 1952?",
+      "options": ["Espionage", "Gross indecency", "Tax evasion", "Treason"],
+      "answer": "Gross indecency",
+      "explanation": "Turing was prosecuted under UK law for 'gross indecency' for his homosexual relationship with Arnold Murray — a law later repealed.",
+      "difficulty": "medium"
+    }
+  ],
+  "created_at": "2024-06-01T10:30:00"
+}
